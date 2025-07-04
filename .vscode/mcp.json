@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "placeholder-generator": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["build/index.js"]
+    }
+  }
+}

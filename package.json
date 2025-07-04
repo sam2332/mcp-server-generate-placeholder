@@ -1,0 +1,27 @@
+{
+  "name": "generate-placeholder",
+  "version": "1.0.0",
+  "description": "MCP server for generating placeholder images",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "generate-placeholder": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc && node build/index.js"
+  },
+  "keywords": ["mcp", "server", "placeholder", "image", "canvas"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.15.0",
+    "@types/node": "^24.0.10",
+    "canvas": "^3.1.2",
+    "zod": "^3.25.74"
+  }
+}
